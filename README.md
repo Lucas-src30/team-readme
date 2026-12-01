@@ -7,6 +7,10 @@ I am Lucas Anton B. Valdevieso, currently undergoing the k-12 program under PSHS
 Lucas    | Student A     | [Lucas-Src30](https://github.com/Lucas-src30)  
 
 Ynzo     | Student B     | [gabyyii22](https://github.com/gabyyii22)
+## Tools
+- VScode
+- GitHub
+- Google Chrome
 ## Contact
 Ask us questions through the Issues tab.
 ## Learning Goals
