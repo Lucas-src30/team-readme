@@ -1,6 +1,6 @@
 # null
 ## About
-This repository is for our branching and merge conflict activity.
+I am Lucas Anton B. Valdevieso, currently undergoing the k-12 program under PSHSS.
 ## Members
 **Name** |   **Role**    | **Username** |  
 
