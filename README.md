@@ -11,6 +11,18 @@ Ynzo     | Student B     | [gabyyii22](https://github.com/gabyyii22)
 - VScode
 - GitHub
 - Google Chrome
+## Meeting Schedule
+**Days** | **Time**
+
+Monday   | 7:10AM-8:10AM
+
+Tuesday  | 9:05AM-10:05AM
+
+Wednesday| 6:00PM-7:00PM
+
+Thursday | 10:35AM-11:35AM
+
+Friday   | 8:15AM-9:15AM
 ## Contact
 Ask us questions through the Issues tab.
 ## Learning Goals
