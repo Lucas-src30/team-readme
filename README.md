@@ -1,6 +1,6 @@
 # null
 ## About
-This repository is for our branching and merge conflict activity.
+My name is Ynzo Gabriell V. Sandag, my year level and course is 3rd and Astrophyscis, and my instructor is Sir Kyle Enorio.
 ## Members
 **Name** |   **Role**    | **Username** |  
 
